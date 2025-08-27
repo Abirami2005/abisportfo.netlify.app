@@ -1,0 +1,245 @@
+*{
+    margin: 0px;
+}
+body{
+    background-color: rgb(2, 2, 59);
+}
+#div1{
+    background-color:rgb(2, 2, 59);
+    height: 450px;
+    color:rgb(209, 216, 216) ;
+}
+ul{
+    background-color: rgb(209, 216, 216);
+    display: block;
+    padding-top: 24px;
+    height: 48px;
+}
+li{
+    display:inline;
+    position: relative;
+    left: 450px;
+    padding: 19px;
+    
+    
+}
+#d{
+    height: 287px;
+    width: 287px;
+    position: relative;
+    left:890px;
+    border: 2px black;
+    border-radius: 143px;
+    margin-top: 43px;
+}
+h2{
+    color:rgb(209, 216, 216) ;
+    display: inline;
+    position: relative;
+    margin-left: 33px;
+    bottom: 223px;
+    font-size: 33px;
+}
+h1{
+    color:rgb(209, 216, 216) ;
+    display: inline;
+    position: relative;
+    margin-left: 328px;
+    font-size: 45px;
+    bottom: 223px;
+}
+#try{
+    color:rgb(209, 216, 216) ;
+    display: inline;
+    position: relative;
+    margin-left: 328px;
+    font-size: 25px;
+    font-weight: bold;
+    bottom: 223px;
+}
+#intro{
+    color:rgb(209, 216, 216) ;
+    display: inline;
+    position: absolute;
+    margin-left: 328px;
+   bottom: 255px;
+}
+#div2{
+   background-color:rgb(209, 216, 216);
+   height: 450px;
+   color: rgb(2, 2, 59);
+}
+#pro,#skil{
+    text-align: center;
+    font-size: 34px;
+    padding-top: 17px;
+}
+#pro1,#nam,#prog,#prog1,#lib1,#tol1{
+    display: inline;
+    position: absolute;
+    margin-left: 328px;
+    padding-top: 10px;
+    font-size: 26px;
+}
+#nam{
+    padding-top: 20px;
+    margin-left: 348px;
+    font-size: 20px;
+}
+#wet{
+    display: inline;
+    position: absolute;
+    margin-left: 348px;
+    padding-top: 30px;
+    color: black;
+}
+#git{
+    border-radius: 33px;
+    height: 30px;
+    display: inline;
+    position: absolute;
+    margin-left: 348px;
+    padding-top: 100px;
+    cursor:pointer;
+    z-index: 10;
+}
+#pro2,#nam2{
+    display: inline;
+    position: absolute;
+    margin-left: 328px;
+    padding-top: 120px;
+    font-size: 26px;
+}
+#nam2{
+    padding-top: 130px;
+    margin-left: 348px;
+    font-size: 20px;
+}
+#wet2{
+    display: inline;
+    position: absolute;
+    margin-left: 348px;
+    padding-top: 140px;
+    color: black;
+}
+#git2{
+    border-radius: 33px;
+    height: 30px;
+    display: inline;
+    position: absolute;
+    margin-left: 348px;
+    padding-top: 189px;
+    cursor:pointer;
+    z-index: 10;
+}
+#div3{
+    background-color:rgb(2, 2, 59);
+    height: 500px;
+    color:rgb(209, 216, 216) ;
+ }
+ #prog1{
+    padding-top: 40px;
+    height: 80px;
+ }
+ #prog2{
+    display: inline;
+    position: absolute;
+    padding-top: 40px;
+    margin-left: 428px;
+    height: 80px;
+    
+ }
+ #prog3{
+    display: inline;
+    position: absolute;
+    padding-top: 40px;
+    margin-left: 538px;
+    height: 80px;
+   
+ }
+ #prog4{
+    display: inline;
+    position: absolute;
+    padding-top: 40px;
+    margin-left: 628px;
+    height: 90px;
+  
+ }
+#lib{
+ display: inline;
+    position: absolute;
+    margin-left: 328px;
+    padding-top: 150px;
+    font-size: 26px;
+}
+#lib1{
+    padding-top: 165px;
+    height: 100px;
+    
+}
+#tol{
+        display: inline;
+        position: absolute;
+        margin-left: 328px;
+        padding-top: 250px;
+        font-size: 26px;
+}
+#tol1{
+    padding-top: 270px;
+    height: 100px;
+    margin-left: 384px;
+   
+}
+#div4{
+    background-color:rgb(209, 216, 216);
+    height: 350px;
+    color: rgb(2, 2, 59);
+ }
+ #li{
+    height: 32px;
+    width: 32px;
+    display: inline;
+    position: absolute;
+    margin-left: 368px;
+    padding-top: 50px;
+ }
+ #z{
+    display: inline;
+    position: absolute;
+    margin-left: 418px;
+    padding-top: 56px;
+ }
+ #gm{
+    height: 32px;
+    width: 32px;
+    display: inline;
+    position: absolute;
+    margin-left: 368px;
+    padding-top: 120px;
+ }
+ #h{
+    display: inline;
+    position: absolute;
+    margin-left: 418px;
+    padding-top: 123px;
+ }
+ #gb{
+    height: 32px;
+    width: 32px;
+    display: inline;
+    position: absolute;
+    margin-left: 368px;
+    padding-top: 190px;
+ }
+ #i{
+    display: inline;
+    position: absolute;
+    margin-left: 418px;
+    padding-top: 196px;  
+ }
+ #div5{
+    background-color:rgb(2, 2, 59);
+    height: 100px;
+    color:rgb(209, 216, 216) ; 
+ }
+ 
